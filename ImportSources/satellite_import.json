@@ -1,0 +1,44 @@
+{
+  "ImportGroups": [
+    {
+      "FileNames": [
+        "F:/epicUE/project/earth/ImportSources/Satellites/MEV-1/MEV-1.fbx"
+      ],
+      "DestinationPath": "/Game/Satellites/MEV-1",
+      "bReplaceExisting": true,
+      "FactoryName": "FbxFactory",
+      "ImportSettings": {
+        "bImportMesh": true,
+        "bImportMaterials": true,
+        "bImportTextures": true,
+        "bImportAsSkeletal": false,
+        "StaticMeshImportData": {
+          "bCombineMeshes": true,
+          "bAutoGenerateCollision": true,
+          "bRemoveDegenerates": true,
+          "bBuildNanite": false
+        }
+      }
+    },
+    {
+      "FileNames": [
+        "F:/epicUE/project/earth/ImportSources/Satellites/ROOSTER/ROOSTER.fbx"
+      ],
+      "DestinationPath": "/Game/Satellites/ROOSTER",
+      "bReplaceExisting": true,
+      "FactoryName": "FbxFactory",
+      "ImportSettings": {
+        "bImportMesh": true,
+        "bImportMaterials": true,
+        "bImportTextures": true,
+        "bImportAsSkeletal": false,
+        "StaticMeshImportData": {
+          "bCombineMeshes": true,
+          "bAutoGenerateCollision": true,
+          "bRemoveDegenerates": true,
+          "bBuildNanite": false
+        }
+      }
+    }
+  ]
+}

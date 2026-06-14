@@ -1,0 +1,13 @@
+{
+  "ImportGroups": [
+    {
+      "FileNames": [
+        "F:/epicUE/project/earth/ImportSources/Satellites/MEV-1/MEV-1_M.jpg",
+        "F:/epicUE/project/earth/ImportSources/Satellites/MEV-1/MEV-1_N.jpg",
+        "F:/epicUE/project/earth/ImportSources/Satellites/MEV-1/MEV-1_R.jpg"
+      ],
+      "DestinationPath": "/Game/Satellites/MEV-1",
+      "bReplaceExisting": true
+    }
+  ]
+}
