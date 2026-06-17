@@ -29,22 +29,31 @@ public:
 	FString BackgroundName = TEXT("earth");
 
 	UPROPERTY(EditAnywhere, Category = "Dataset")
-	int32 DistanceKmLabel = 20;
+	int32 DistanceKmLabel = 10;
 
 	UPROPERTY(EditAnywhere, Category = "Dataset")
-	int32 ResolutionX = 1024;
+	TArray<int32> DistanceKmLabels;
 
 	UPROPERTY(EditAnywhere, Category = "Dataset")
-	int32 ResolutionY = 1024;
+	TArray<float> TargetImageFractions;
 
 	UPROPERTY(EditAnywhere, Category = "Dataset")
-	float FovDegrees = 10.0f;
+	bool bUseImageFractionDistances = false;
 
 	UPROPERTY(EditAnywhere, Category = "Dataset")
-	float CameraDistanceMultiplier = 6.0f;
+	float KmToUe = 3500.0f;
 
 	UPROPERTY(EditAnywhere, Category = "Dataset")
-	float MinCameraDistanceUe = 1800.0f;
+	int32 ResolutionX = 1920;
+
+	UPROPERTY(EditAnywhere, Category = "Dataset")
+	int32 ResolutionY = 1080;
+
+	UPROPERTY(EditAnywhere, Category = "Dataset")
+	float FovDegrees = 6.0f;
+
+	UPROPERTY(EditAnywhere, Category = "Dataset")
+	float LateralViewStrength = 0.9f;
 
 	UPROPERTY(EditAnywhere, Category = "Dataset")
 	TArray<int32> PhiDegrees;
@@ -69,4 +78,5 @@ private:
 	static TSharedPtr<FJsonValue> MakeNumberArray(const FVector& Vector);
 	static TSharedPtr<FJsonValue> MakeNumberArray(const FRotator& Rotator);
 	static TSharedPtr<FJsonValue> MakeIntArray(int32 X, int32 Y);
+	float CalculateCameraDistance(float SatelliteRadius, int32 DistanceLabel, int32 DistanceIndex, float& OutTargetImageFraction) const;
 };
